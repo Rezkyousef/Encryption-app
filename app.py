@@ -126,6 +126,9 @@ STUDENT1_NAME = "Rezk Youssef Rezk Khallaf"
 STUDENT2_NAME = "Ibrahim Hasan Abdullah Hasan" 
 STUDENT1_ID = 420230148
 STUDENT2_ID = 420230088
+STUDENT3_NAME = "Belal Wael AbdelAty" 
+STUDENT3_ID = 420230124
+
 
 
 # --- Block 2: Sidebar Navigation & Student Info ---
