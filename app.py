@@ -9,8 +9,8 @@ import math
 # --- Block 1: Setup and Configuration ---
 st.set_page_config(page_title="Computer Security Tasks", layout="wide")
 
-STUDENT_NAME = "Rezk Youssef Rezk Khallaf"
-STUDENT_ID = "420230148"  # اكتب الـ ID بتاعك هنا
+STUDENT_NAME = "Rezk Youssef Rezk Khallaf (420230148) - Ibrahim Hasan Abdullah Hasan (420230088)"
+STUDENT_ID = "" 
 OTP_KEY_FILE = "otp_server_keys.json"
 
 # Initialize session state variables
