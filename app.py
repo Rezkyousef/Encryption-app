@@ -122,12 +122,18 @@ def rsa_decrypt(ciphertext, private_key):
         length = (m_int.bit_length() + 7) // 8
         decrypted_bytes.extend(m_int.to_bytes(max(1, length), "big"))
     return decrypted_bytes.decode("utf-8")
+STUDENT1_NAME = "Rezk Youssef Rezk Khallaf" 
+STUDENT2_NAME = "Ibrahim Hasan Abdullah Hasan" 
+STUDENT1_ID = 420230148
+STUDENT2_ID = 420230088
 
 
 # --- Block 2: Sidebar Navigation & Student Info ---
 st.sidebar.title("Computer Security Tasks")
-st.sidebar.write(f"Name: {STUDENT_NAME}")
-st.sidebar.write(f"ID: {STUDENT_ID}")
+st.sidebar.write(f"Name: {STUDENT1_NAME}")
+st.sidebar.write(f"ID: {STUDENT1_ID}")
+st.sidebar.write(f"Name: {STUDENT2_NAME}")
+st.sidebar.write(f"ID: {STUDENT2_ID}")
 st.sidebar.markdown("---")
 
 task = st.sidebar.radio(
