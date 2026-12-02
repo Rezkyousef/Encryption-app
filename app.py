@@ -137,6 +137,8 @@ st.sidebar.write(f"Name: {STUDENT1_NAME}")
 st.sidebar.write(f"ID: {STUDENT1_ID}")
 st.sidebar.write(f"Name: {STUDENT2_NAME}")
 st.sidebar.write(f"ID: {STUDENT2_ID}")
+st.sidebar.write(f"Name: {STUDENT3_NAME}")
+st.sidebar.write(f"ID: {STUDENT3_ID}")
 st.sidebar.markdown("---")
 
 task = st.sidebar.radio(
